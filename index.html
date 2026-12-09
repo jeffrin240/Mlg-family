@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="MLG FAMILY Esports - Free Fire community tournaments.">
+  <title>MLG FAMILY | Esports</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#home" aria-label="MLG Family home">
+      <span class="logo">MLG</span>
+      <span>FAMILY <span class="orange">ESPORTS</span></span>
+    </a>
+
+    <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation"
+            aria-expanded="false" aria-controls="nav">☰</button>
+
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#tournaments">Tournaments</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="tag">WELCOME TO MLG FAMILY</span>
+        <h1>PLAY TO<br><span class="orange">DOMINATE.</span></h1>
+        <p>Compete with the best. Build your squad. Become the champion.</p>
+        <a href="#tournaments" class="primary-btn">EXPLORE TOURNAMENTS <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-symbol" aria-hidden="true">MLG<span>ESPORTS</span></div>
+    </section>
+
+    <section class="stats" aria-label="Community highlights">
+      <div><strong>MLG</strong><span>Our Community</span></div>
+      <div><strong>24/7</strong><span>Updates</span></div>
+      <div><strong>FF</strong><span>Battle Arena</span></div>
+    </section>
+
+    <section class="section" id="tournaments">
+      <div class="section-heading">
+        <div>
+          <span class="tag">COMPETE NOW</span>
+          <h2>UPCOMING <span class="orange">TOURNAMENTS</span></h2>
+        </div>
+      </div>
+      <div class="tournament-grid" id="tournament-list" aria-live="polite"></div>
+      <p class="demo-note">Tournament details shown here are examples. Confirm dates, fees and prizes with the organizer before registering.</p>
+    </section>
+
+    <section class="about" id="about">
+      <span class="tag">OUR GUILD</span>
+      <h2>ONE FAMILY.<br><span class="orange">ONE VICTORY.</span></h2>
+      <p>MLG FAMILY brings players together through competitive Free Fire community tournaments.</p>
+    </section>
+
+    <section class="contact section" id="contact">
+      <span class="tag">GET IN TOUCH</span>
+      <h2>READY TO <span class="orange">PLAY?</span></h2>
+      <p>Follow our community channels for tournament announcements and registration updates.</p>
+      <!-- Replace # with your real Instagram / WhatsApp / Discord URL. -->
+      <a class="primary-btn" href="#" id="community-link">COMMUNITY LINK</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand"><span class="logo">MLG</span> FAMILY ESPORTS</div>
+    <p>© <span id="year"></span> MLG FAMILY. All rights reserved.</p>
+    <p class="footer-note">Independent community tournament organizer. Not affiliated with or endorsed by Garena.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
