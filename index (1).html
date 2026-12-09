@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b22">
+  <meta name="description" content="MLG FAMILY Free Fire esports tournaments, team registration and slot updates.">
+  <title>MLG FAMILY | Free Fire Esports</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="MLG FAMILY home">
+      <span class="brand-mark">MLG</span>
+      <span class="brand-name">MLG FAMILY <b>ESPORTS</b></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a class="active" href="#home">HOME</a>
+      <a href="#register">REGISTER</a>
+      <a href="#slots">SLOTS</a>
+      <a href="#points">POINTS</a>
+      <a class="sign-in" href="#contact">SIGN IN</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero panel" id="home">
+      <div class="hero-logos" aria-label="MLG FAMILY logo">
+        <div class="emblem">MLG<span>FAMILY</span></div>
+        <span class="cross">✦</span>
+        <div class="emblem emblem-alt">FF<span>ESPORTS</span></div>
+      </div>
+      <p class="eyebrow">WELCOME TO MLG FAMILY ESPORTS</p>
+      <h1>SQUAD UP. LOCK<br>YOUR <span>SLOT.</span></h1>
+      <p class="hero-copy">Join the battle. Build your squad. Compete for the Booyah.</p>
+      <div class="hero-actions" id="register">
+        <a class="btn btn-primary" href="#tournaments">REGISTER YOUR TEAM</a>
+        <a class="btn btn-outline" href="#community">VOTE</a>
+      </div>
+    </section>
+
+    <section class="community panel" id="community">
+      <div class="community-icon">📲</div>
+      <div class="community-content">
+        <h2>MLG FAMILY<br>TOURNAMENT UPDATES</h2>
+        <p>Join our WhatsApp community to get tournament announcements, slot updates and match information first.</p>
+        <!-- Replace the # below with your WhatsApp group invite link. -->
+        <a class="btn btn-whatsapp" href="#" id="whatsapp-link">📲 JOIN WHATSAPP GROUP</a>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Tournament statistics">
+      <article class="stat-card">
+        <strong>00</strong>
+        <span>TOURNAMENTS<br>LIVE</span>
+      </article>
+      <article class="stat-card">
+        <strong>48</strong>
+        <span>TEAM SLOTS<br>AVAILABLE</span>
+      </article>
+    </section>
+
+    <section class="section" id="tournaments">
+      <div class="section-title">
+        <p class="eyebrow">FIND YOUR NEXT MATCH</p>
+        <h2>UPCOMING <span>TOURNAMENTS</span></h2>
+      </div>
+      <div class="tournament-grid" id="tournament-list"></div>
+      <p class="notice">Tournament information is currently a sample. Official dates, entry details and prizes will be announced by MLG FAMILY.</p>
+    </section>
+
+    <section class="section points-section" id="slots">
+      <div class="section-title">
+        <p class="eyebrow">CHOOSE YOUR BATTLE</p>
+        <h2>TOURNAMENT <span>SLOTS</span></h2>
+      </div>
+      <div class="slot-preview">
+        <div><span class="slot-dot available"></span><b>AVAILABLE</b><small>Slots will appear here</small></div>
+        <div><span class="slot-dot pending"></span><b>PENDING</b><small>Awaiting confirmation</small></div>
+        <div><span class="slot-dot booked"></span><b>BOOKED</b><small>Already reserved</small></div>
+      </div>
+    </section>
+
+    <section class="section points-section" id="points">
+      <div class="section-title">
+        <p class="eyebrow">TRACK THE CHAMPIONS</p>
+        <h2>LEADERBOARD <span>& POINTS</span></h2>
+      </div>
+      <div class="empty-state">🏆 Leaderboard will be updated after matches begin.</div>
+    </section>
+
+    <section class="contact panel" id="contact">
+      <p class="eyebrow">STAY CONNECTED</p>
+      <h2>READY TO <span>DOMINATE?</span></h2>
+      <p>Follow MLG FAMILY for upcoming Free Fire tournaments and announcements.</p>
+      <a class="btn btn-primary" href="#community">JOIN OUR COMMUNITY</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><span class="brand-mark">MLG</span> MLG FAMILY ESPORTS</div>
+    <p>© <span id="year"></span> MLG FAMILY. All rights reserved.</p>
+    <small>Independent community tournament organizer. Not affiliated with or endorsed by Garena.</small>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
